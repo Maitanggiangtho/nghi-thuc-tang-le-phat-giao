@@ -16,6 +16,7 @@
 
 # 2\. Ý nghĩa của nghi thức tang lễ Phật giáo
 
+Xem thêm: https://maitanggiangtho.vn/nghi-thuc-tang-le-phat-giao/
 # Theo quan niệm Phật giáo, cái chết không phải là sự kết thúc mà chỉ là sự chuyển đổi từ kiếp này sang kiếp khác. Vì vậy, nghi thức tang lễ có ý nghĩa:
 
 # 
